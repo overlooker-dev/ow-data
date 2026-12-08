@@ -782,6 +782,46 @@
     ]
   },
   {
+    "name": "Hudson",
+    "slug": "hudson",
+    "role": "damage",
+    "subrole": "specialist",
+    "portrait": "hero_portraits/Hudson.png",
+    "icon": "hero_icons/Hudson.png",
+    "color": "#A08460",
+    "aliases": [],
+    "perks": [
+      {
+        "name": "Storm Protection",
+        "slug": "storm_protection",
+        "tier": "minor",
+        "slot": 1,
+        "icon": "perks/hudson/storm_protection.png"
+      },
+      {
+        "name": "Wiretap",
+        "slug": "wiretap",
+        "tier": "minor",
+        "slot": 2,
+        "icon": "perks/hudson/wiretap.png"
+      },
+      {
+        "name": "Static Recharge",
+        "slug": "static_recharge",
+        "tier": "major",
+        "slot": 3,
+        "icon": "perks/hudson/static_recharge.png"
+      },
+      {
+        "name": "Knockout",
+        "slug": "knockout",
+        "tier": "major",
+        "slot": 4,
+        "icon": "perks/hudson/knockout.png"
+      }
+    ]
+  },
+  {
     "name": "Illari",
     "slug": "illari",
     "role": "support",
@@ -2184,7 +2224,16 @@
         "slug": "steamroller",
         "tier": "minor",
         "slot": 1,
-        "icon": "perks/wrecking_ball/steamroller.png"
+        "icon": "perks/wrecking_ball/steamroller.png",
+        "removed_on": "2026-12-08"
+      },
+      {
+        "name": "Pack Rat",
+        "slug": "pack_rat",
+        "tier": "minor",
+        "slot": 1,
+        "icon": "perks/wrecking_ball/pack_rat.png",
+        "added_on": "2026-12-08"
       },
       {
         "name": "Multi-Ball",
@@ -2205,7 +2254,16 @@
         "slug": "adaptive_barrier",
         "tier": "major",
         "slot": 4,
-        "icon": "perks/wrecking_ball/adaptive_barrier.png"
+        "icon": "perks/wrecking_ball/adaptive_barrier.png",
+        "removed_on": "2026-12-08"
+      },
+      {
+        "name": "Steamroller",
+        "slug": "steamroller_major",
+        "tier": "major",
+        "slot": 4,
+        "icon": "perks/wrecking_ball/steamroller.png",
+        "added_on": "2026-12-08"
       }
     ]
   },
